@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <h1>Movie: {{ movie.id }}:  {{ movie.title }}</h1>
+        <hr>
+        <p>Director: {{ movie.director }} </p>
+        <p>Janr: {{ movie.genre }}</p>
+        <p>Release Date: {{ movie.release_date }}</p>
+        <p>Rating: {{ movie.rating }}</p>
+        <p>Description: {{ movie.description }}</p>
+        <hr>
+        <a href="{% url "update" movie.id %}">Update</a>
+        <a href="{% url "delete" movie.id %}">Delete Movie</a>
+</body>
+</html>

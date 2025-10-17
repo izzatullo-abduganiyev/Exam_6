@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="POST" action="{% url "delete" movie.id %}">
+        {% csrf_token %}
+        <p>Rostan ham shu kinoni o'chirmoqchimisiz : {{ movie.title }}?</p>
+        <button type="submit">Yes, Delete</button>
+        <a href="{% url "movie" movie.id %}">Cancel</a>
+    </form>
+</body>
+</html>
